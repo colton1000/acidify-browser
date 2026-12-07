@@ -1,0 +1,1 @@
+/mnt/c/Users/colton/Downloads/acidify-browser-linux-v0.0.1/target/x86_64-unknown-linux-gnu/release/acidify-browser: /mnt/c/Users/colton/Downloads/acidify-browser-linux-v0.0.1/acidify-logo.jpg /mnt/c/Users/colton/Downloads/acidify-browser-linux-v0.0.1/src/main.rs
